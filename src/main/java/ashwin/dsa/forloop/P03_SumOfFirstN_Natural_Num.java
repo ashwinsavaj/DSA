@@ -1,6 +1,6 @@
 package ashwin.dsa.forloop;
 
-public class SumOfFirstNNaturalNum {
+public class P03_SumOfFirstN_Natural_Num {
     public static void main(String[] args) {
         int n = 5;
         int sum = 0;

@@ -3,7 +3,7 @@ package ashwin.dsa.forloop;
 /**
  * https://www.geeksforgeeks.org/problems/sum-of-first-n-terms5843/1
  * **/
-public class SumOfNTerms {
+public class P04_SumOfNTerms {
     public static void main(String[] args) {
         int n = 5;
         int sum = sumOfSeries(5);
