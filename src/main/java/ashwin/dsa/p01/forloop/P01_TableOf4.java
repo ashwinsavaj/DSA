@@ -1,4 +1,4 @@
-package ashwin.dsa.forloop;
+package ashwin.dsa.p01.forloop;
 
 public class P01_TableOf4 {
     public static void main(String[] args) {

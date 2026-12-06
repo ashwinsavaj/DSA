@@ -1,4 +1,4 @@
-package ashwin.dsa.forloop;
+package ashwin.dsa.p01.forloop;
 
 /**
  * https://leetcode.com/problems/fibonacci-number/

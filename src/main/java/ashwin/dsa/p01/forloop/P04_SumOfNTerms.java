@@ -1,4 +1,4 @@
-package ashwin.dsa.forloop;
+package ashwin.dsa.p01.forloop;
 
 /**
  * https://www.geeksforgeeks.org/problems/sum-of-first-n-terms5843/1

@@ -1,4 +1,4 @@
-package ashwin.dsa.forloop;
+package ashwin.dsa.p01.forloop;
 
 import java.util.ArrayList;
 import java.util.List;

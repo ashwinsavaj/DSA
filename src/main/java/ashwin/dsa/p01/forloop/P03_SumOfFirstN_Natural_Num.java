@@ -1,4 +1,4 @@
-package ashwin.dsa.forloop;
+package ashwin.dsa.p01.forloop;
 
 public class P03_SumOfFirstN_Natural_Num {
     public static void main(String[] args) {
