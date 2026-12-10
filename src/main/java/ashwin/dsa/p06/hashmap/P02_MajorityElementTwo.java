@@ -40,9 +40,9 @@ public class P02_MajorityElementTwo {
     // Step 1: Find two potential majority candidates
     private static int[] findCandidates(int[] nums) {
 
-        //Initialize candidates with different extreme integer values.
-// This prevents both candidates from matching the same element
-// before they are assigned actual values from the input array.
+        /* Initialize candidates with different extreme integer values.
+This prevents both candidates from matching the same element
+ before they are assigned actual values from the input array.*/
         int majorityA = Integer.MIN_VALUE;
         int majorityB = Integer.MAX_VALUE;
 
