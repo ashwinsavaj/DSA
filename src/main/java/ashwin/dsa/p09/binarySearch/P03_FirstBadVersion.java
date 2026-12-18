@@ -1,3 +1,4 @@
+/*
 package ashwin.dsa.p09.binarySearch;
 
 // https://leetcode.com/problems/first-bad-version/description/
@@ -46,3 +47,4 @@ public class P03_FirstBadVersion {
         return (int) left;
     }
 }
+*/

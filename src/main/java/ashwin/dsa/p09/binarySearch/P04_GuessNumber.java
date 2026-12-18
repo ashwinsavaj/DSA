@@ -1,11 +1,14 @@
+/*
 package ashwin.dsa.p09.binarySearch;
 
+*/
 /**
  * https://leetcode.com/problems/guess-number-higher-or-lower/
  * <p>
  * time = O(log n) ; space = O(1) ;
  *
- */
+ *//*
+
 public class P04_GuessNumber {
 
     public int guessNumber(int n) {
@@ -25,3 +28,4 @@ public class P04_GuessNumber {
         return -1;
     }
 }
+*/

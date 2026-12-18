@@ -5,6 +5,7 @@ package ashwin.dsa.p04.arraysandstrings;
  * <p>
  * Time complexity: O(N) Space complexity: O(1)
  *
+ * This will take care of both the scenarios. 1. Max product of two elements and 2. Min product of two elements.
  **/
 public class P05_MaxProductOfTwoElements_Approch2 {
     public static int maxProduct(int[] nums) {

@@ -3,9 +3,9 @@ package ashwin.dsa.p02.digit;
 public class P07_Rotate_Number_By_K {
     public static void main(String[] args) {
         int num = 1234567;
-        int k = -1;
+        int k = -1; // kth time rotate
         int copy = num;
-        int d = 0;
+        int d = 0; // count length of digit.
         while (copy != 0) {
             d++;
             copy /= 10;

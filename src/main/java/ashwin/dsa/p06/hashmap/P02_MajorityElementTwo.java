@@ -6,6 +6,14 @@ import java.util.List;
 /**
  * https://leetcode.com/problems/majority-element-ii/
  *
+ * Given an integer array of size n, find all elements that appear more than ⌊n / 3⌋ times.
+ *
+ *
+ * Input: nums = [3,2,3]
+ * Output: [3]
+ *
+ * Input: nums = [1,2]
+ * Output: [1,2]
  **/
 public class P02_MajorityElementTwo {
     public static void main(String[] args) {
